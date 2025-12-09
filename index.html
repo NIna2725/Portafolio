@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giovanni Gallegos | Portfolio</title>
+    <meta name="description"
+        content="Portafolio de Giovanni Gallegos, Estudiante de Ingeniería de Software y Especialista en Automatización">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=7">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">Giovanni Gallegos</a>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge">Ingeniería de Software & Automatización</span>
+                    <h1>Desarrollando soluciones con <span class="gradient-text">IA y Backend</span>.</h1>
+                    <p>Estudiante apasionado por la programación, bases de datos y la creación de flujos automatizados
+                        con n8n y LLMs.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+                        <a href="#contact" class="btn btn-outline">Contáctame</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-skills-grid">
+                        <!-- Card 1 -->
+                        <div class="skill-card-large glass">
+                            <h4>HTML5</h4>
+                            <i class="fab fa-html5" style="color: #e34f26;"></i>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="skill-card-large glass">
+                            <h4>CSS3</h4>
+                            <i class="fab fa-css3-alt" style="color: #1572b6;"></i>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="skill-card-large glass">
+                            <h4>JavaScript</h4>
+                            <i class="fab fa-js" style="color: #f7df1e;"></i>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="skill-card-large glass">
+                            <h4>Java</h4>
+                            <i class="fab fa-java" style="color: #e76f00;"></i>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="skill-card-large glass">
+                            <h4>Spring</h4>
+                            <i class="fas fa-leaf" style="color: #6db33f;"></i>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="skill-card-large glass">
+                            <h4>GitHub</h4>
+                            <i class="fab fa-github" style="color: #ffffff;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Sobre <span class="gradient-text">Mí</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card glass">
+                        <h3>¿Quién soy?</h3>
+                        <p>Soy Giovanni Marcelo Gallegos De La Cruz, estudiante de Ingeniería de Software en la UPC
+                            (Lima, Perú). Me enfoco en backend y automatización, disfrutando aprender nuevas
+                            tecnologías
+                            como flujos en n8n y manejo de APIs. Busco aportar soluciones eficientes mientras
+                            continúo
+                            mi desarrollo profesional.</p>
+                    </div>
+                    <div class="skills-card glass">
+                        <h3>Tech Stack</h3>
+                        <div class="tags">
+                            <span><i class="fas fa-project-diagram" style="color: #ff6d5a;"></i> n8n</span>
+                            <span><i class="fas fa-leaf" style="color: #6db33f;"></i> Spring Boot 3</span>
+                            <span><i class="fab fa-java" style="color: #e76f00;"></i> Java</span>
+                            <span><i class="fas fa-database" style="color: #336791;"></i> PostgreSQL</span>
+                            <span><i class="fas fa-bolt" style="color: #3ecf8e;"></i> Supabase</span>
+                            <span><i class="fas fa-robot" style="color: #10a37f;"></i> OpenAI API</span>
+                            <span><i class="fas fa-link" style="color: #ffffff;"></i> LangChain</span>
+                            <span><i class="fab fa-git-alt" style="color: #f1502f;"></i> Git/GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <section id="projects" class="section">
+                    <div class="container">
+                        <div class="section-header">
+                            <h2>Mis <span class="gradient-text">Proyectos</span></h2>
+                            <div class="projects-grid">
+                                <!-- Project 1: Sistema Hotel -->
+                                <article class="project-card glass">
+                                    <div class="project-image">
+                                        <img src="assets/hotel_project.jpg" alt="Backend Code - Sistema Hotel"
+                                            style="width: 100%; height: 100%; object-fit: cover;">
+                                    </div>
+                                    <div class="project-info">
+                                        <h3>Sistema de Gestión Hotelera</h3>
+                                        <p>Backend robusto construido con <strong>Spring Boot 3</strong> y <strong>Java
+                                                25</strong>. Implementa seguridad con Spring Security, persistencia de
+                                            datos con
+                                            <strong>PostgreSQL</strong> y JPA, y optimización de código con Lombok.
+                                            Arquitectura
+                                            escalable y segura.
+                                        </p>
+                                        <div class="project-links">
+                                            <a href="#" class="link-icon"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Project 2: AI Automation -->
+                                <article class="project-card glass">
+                                    <div class="project-image">
+                                        <img src="assets/ai_project.jpg" alt="AI Agent Workflow - n8n"
+                                            style="width: 100%; height: 100%; object-fit: cover;">
+                                    </div>
+                                    <div class="project-info">
+                                        <h3>Automatizaciones con IA</h3>
+                                        <p>Flujo avanzado en <strong>n8n</strong> integrando <strong>LangChain</strong>
+                                            y
+                                            <strong>OpenAI (GPT-4)</strong>. Utiliza Agentes especializados para toma de
+                                            pedidos
+                                            y consultas. Persistencia de datos en <strong>Supabase</strong> y extracción
+                                            inteligente de entidades.
+                                        </p>
+                                        <div class="project-links">
+                                            <a href="#" class="link-icon"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact">
+                    <div class="container" style="text-align: center; padding: 30px 0;">
+                        <div class="contact-text" style="max-width: 600px; margin: 0 auto;">
+                            <h2>¿Hablamos?</h2>
+                            <p>Estoy disponible para nuevos desafíos en backend y automatización.</p>
+                            <div class="social-links" style="justify-content: center;">
+                                <a href="mailto:filio2505@gmail.com" class="social-btn"><i
+                                        class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/NIna2725" target="_blank" class="social-btn"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                            <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-muted);">Lima, Perú</p>
+                        </div>
+                    </div>
+                </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Giovanni Gallegos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
